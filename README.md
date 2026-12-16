@@ -2,7 +2,7 @@
 
 **Independent by nature. Creative without limits.**
 
-Vanguard Arts is an independent creative house building original work across music,
+**Vanguard Arts SRL** is an independent creative house building original work across music,
 software, graphics, and stories.
 
 ## What we make
